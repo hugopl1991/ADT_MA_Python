@@ -1,0 +1,29 @@
+# Ambientes virtuais
+.venv/
+venv/
+env/
+
+# Caches e arquivos temporários do Python
+__pycache__/
+*.py[cod]
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Artefatos de empacotamento
+build/
+dist/
+*.egg-info/
+
+# Figuras geradas pelos scripts
+adt_serie_temporal_*.png
+adt_media_desvio_*.png
+
+# Arquivos de editores e sistemas operacionais
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
