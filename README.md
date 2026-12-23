@@ -54,3 +54,9 @@ git clone https://github.com/hugopl1991/ADT_MEB_python.git
 cd ADT_MEB_python
 pip install -r requirements.txt
 ```
+
+---
+
+## 📄 Licença
+
+Este projeto está licenciado sob a [Licença MIT](LICENSE).
